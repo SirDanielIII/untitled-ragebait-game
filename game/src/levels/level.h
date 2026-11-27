@@ -82,6 +82,8 @@ namespace rage {
         // Asset IDs for the objects above, from the level's sprites file. These
         // replace an object's own .assetId when the level loads.
         std::vector<SpriteAssignment> sprites;
+        // How far the camera zooms in. 2.0 for most levels; Level 3 uses 1.5 to show more.
+        float cameraZoom = 2.0f;
     };
 
     class Level {
