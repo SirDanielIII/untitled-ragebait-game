@@ -237,7 +237,9 @@ namespace rage {
     {
         fireClock = std::fmod(fireClock + dt, 2.7f);
         const auto burn = [&](const char *id, float start, float end) {
-            Objects().Get(id)->SetActive(fireClock >= start && fireClock < end);
+            auto *pillar = Objects().Get(id);
+            pillar->SetActive(fireClock >= start && fireClock < end);
+            pillar->SetAnimationTime(fireClock - start); // flame grows from its first frame each time
         };
         burn("fire-pillar-a", 0.3f, 1.7f);
         burn("fire-pillar-b", 0.8f, 2.2f);

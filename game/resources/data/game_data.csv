@@ -27,3 +27,13 @@ kitchen_cabinet_idle,kitchen_cabinet,kitchen_single_cabinet.png,16,32,1,,,,botto
 kitchen_sink_idle,kitchen_sink,kitchen_sink.png,48,32,1,,,,bottom-centre,,Middle,Kitchen sink counter; not placed in a level yet
 toilet_idle,toilet,bathroom_toilet.png,16,32,1,,,,bottom-centre,,Middle,Level 0 toilet
 bath_sink_idle,bath_sink,bathroom_sink.png,32,32,1,,,,bottom-centre,,Middle,Level 0 bathroom sink
+fridge_idle,fridge,kitchen_fridge.png,32,48,1,,,,bottom-centre,,Middle,Level 0 fridge; colours not fixed yet
+ceiling_light_idle,ceiling_light,falling_light.png,16,16,1,,,,top-left,,Middle,Level 0 ceiling lights; colours not fixed yet
+student_bed_idle,student_bed,bedroom_bed.png,48,32,3,,10,Yes,bottom-centre,,Middle,Level 0 bed with sleeper; colours on the head not fixed yet
+fireplace_monster_idle,fireplace_monster,fireplace_monster.png,48,48,1,,,,bottom-centre,,Middle,Level 0 fireplace; not animated yet
+parked_car_back_idle,parked_car_back,car_back.png,48,32,1,,,,bottom-centre,,Middle,Red car seen from the back; not placed yet; colours not fixed yet
+kitchen_drawers_large_idle,kitchen_drawers_large,kitchen_drawers_large.png,32,32,1,,,,bottom-centre,,Middle,Not placed yet; colours not fixed yet
+kitchen_drawers_small_idle,kitchen_drawers_small,kitchen_drawers_small.png,16,32,1,,,,bottom-centre,,Middle,Not placed yet; colours not fixed yet
+kitchen_counter_single_idle,kitchen_counter_single,kitchen_single_counter.png,16,32,1,,,,bottom-centre,,Middle,Not placed yet; colours not fixed yet
+fire_pillar_burn,fire_pillar,flame_spire.png,32,80,5,,10,No,bottom-centre,,Middle,Level 0 fire pillars; grows over 5 frames then holds
+garage_shutter_idle,garage_shutter,garage_door_back.png,48,32,1,,,,bottom-centre,,Middle,Level 0 garage door seen from inside
